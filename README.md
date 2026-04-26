@@ -1,6 +1,8 @@
 # Decentralized Identity (DID) Management System
 
 A blockchain-based DID management system built using Ethereum smart contracts and Hardhat.
+<br>
+<a href="https://drive.google.com/file/d/1293xCq_QjrWPjAv-w5rbBlj69DaRybfG/view">paper</a>
 
 ## Understanding DID Identifiers
 
